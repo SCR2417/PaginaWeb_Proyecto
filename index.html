@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadoras Humanas | NASA</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Space+Grotesk:wght@300;500;700&family=Lora:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/styles.css">
+    
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNavbar" data-bs-offset="100">
+
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNavbar">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">NASA'S COMPUTERS</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav gap-4">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#historia">Historia</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#perfiles">Perfiles</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#misiones">Misiones</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="first-section d-flex align-items-center" id="inicio">
+        <canvas id="math-stars"></canvas>
+        <div class="orbit-circle orbit-1"></div>
+        <div class="orbit-circle orbit-2"></div>
+
+        <div class="container position-relative" style="z-index: 10;">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <span class="first-section-subtitle d-block mb-3 reveal">• 1935 &mdash; 1969 •</span>
+                    <h1 class="first-section-title mb-4 reveal">FIGURES<br>IN THE STARS</h1>
+                    <p class="first-section-desc lead mb-5 reveal">
+                        Antes de los circuitos de silicio, el viaje a la Luna fue impulsado por la mente humana. La historia no contada de las mujeres que calcularon lo imposible.
+                    </p>
+                    <a href="#historia" class="btn btn-principal reveal">DESCUBRIR HISTORIA</a>
+                </div>
+                <div class="col-lg-6 text-end first-section-visual reveal">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Katherine_Johnson_1983.jpg" alt="Katherine Johnson" class="img-personaje img-fluid">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="history-section" id="historia">
+        <div class="container position-relative">
+            <div class="text-center mb-5 reveal">
+                <h2 style="color: #2E4631; font-size: 3rem;">El Camino a las Estrellas</h2>
+                <p>De la segregación a la órbita terrestre.</p>
+            </div>
+
+            <div class="d-none d-md-block timeline-line"></div>
+
+            <div class="row mb-5 justify-content-center align-items-center reveal">
+                <div class="col-md-5 left-side position-relative">
+                    <div class="timeline-dot d-none d-md-block"></div>
+                    <div class="timeline-card text-end">
+                        <span style="color:#D4AF37; font-weight:700;">1935</span>
+                        <h4>Computadoras Humanas</h4>
+                        <p>La NACA comienza a contratar mujeres para procesar datos de pruebas de túneles de viento.</p>
+                    </div>
+                </div>
+                <div class="col-md-5 offset-md-1"></div>
+            </div>
+
+            <div class="row mb-5 justify-content-center align-items-center reveal">
+                <div class="col-md-5"></div>
+                <div class="col-md-5 right-side position-relative timeline-col">
+                    <div class="timeline-dot d-none d-md-block"></div>
+                    <div class="timeline-card">
+                        <span style="color:#D4AF37; font-weight:700;">1943</span>
+                        <h4>West Area Computers</h4>
+                        <p>Durante la WWII, se establece un grupo segregado de matemáticas afroamericanas brillantes.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row justify-content-center align-items-center reveal">
+                <div class="col-md-5 left-side position-relative">
+                    <div class="timeline-dot d-none d-md-block"></div>
+                    <div class="timeline-card text-end">
+                        <span style="color:#D4AF37; font-weight:700;">1962</span>
+                        <h4>La Órbita de Glenn</h4>
+                        <p>John Glenn exige que Katherine Johnson verifique manualmente los números de la IBM antes de volar.</p>
+                    </div>
+                </div>
+                <div class="col-md-5 offset-md-1"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="carousel-section" id="perfiles">
+        <div class="container reveal">
+            <div class="text-center mb-5">
+                <h2 style="color: #2E4631; font-size: 3rem;">Mentes Brillantes</h2>
+            </div>
+
+            <div id="profilesCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#profilesCarousel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#profilesCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#profilesCarousel" data-bs-slide-to="2"></button>
+                </div>
+                
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row g-0">
+                            <div class="col-md-5 carousel-img-wrapper">
+                                <img src="https://observer.com/wp-content/uploads/sites/2/2020/02/Katherine_Johnson_at_NASA_in_1966-e1582560991459.jpg?quality=80&strip" class="d-block w-100" alt="Katherine Johnson">
+                            </div>
+                            <div class="col-md-7 d-flex align-items-center p-5">
+                                <div>
+                                    <h3 style="color: #2E4631;">Katherine Johnson</h3>
+                                    <p class="text-muted mb-3">Mecánica Orbital</p>
+                                    <p class="lead fs-6">"Simplemente hacía los cálculos. Me gustaba trabajar. Y cuando trabajas en lo que amas, no es trabajo."</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="row g-0">
+                            <div class="col-md-5 carousel-img-wrapper">
+                                <img src="https://samepassage.org/wp-content/uploads/2021/03/Dorothy-Vaughan-585x385.png" class="d-block w-100" alt="Dorothy Vaughan">
+                            </div>
+                            <div class="col-md-7 d-flex align-items-center p-5">
+                                <div>
+                                    <h3 style="color: #2E4631;">Dorothy Vaughan</h3>
+                                    <p class="text-muted mb-3">Programación FORTRAN</p>
+                                    <p class="lead fs-6">Primera supervisora negra de la NACA. Vio el futuro en las computadoras digitales y se enseñó a sí misma para no quedarse atrás.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="row g-0">
+                            <div class="col-md-5 carousel-img-wrapper">
+                                <img src="https://i.pinimg.com/736x/b0/4c/1d/b04c1d94a77ce0acc207606b03a1222f.jpg" class="d-block w-100" alt="Mary Jackson">
+                            </div>
+                            <div class="col-md-7 d-flex align-items-center p-5">
+                                <div>
+                                    <h3 style="color: #2E4631;">Mary Jackson</h3>
+                                    <p class="text-muted mb-3">Ingeniería Aeronáutica</p>
+                                    <p class="lead fs-6">Luchó en los tribunales para estudiar en una escuela de blancos y convertirse en la primera ingeniera afroamericana de la NASA.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="carousel-control-prev" type="button" data-bs-target="#profilesCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#profilesCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="missions-section" id="misiones">
+        <div class="container text-center mb-5 reveal">
+            <h2>Impacto Global</h2>
+            <p class="opacity-75">Más allá de los números</p>
+        </div>
+        
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4 reveal">
+                    <div class="card mission-card h-100 p-4 text-white" data-bs-toggle="modal" data-bs-target="#infoModal" data-mission="mercury">
+                        <div class="card-body text-center">
+                            <div class="display-4 mb-3">🚀</div>
+                            <h4 class="card-title">Proyecto Mercury</h4>
+                            <p class="card-text opacity-75">Los primeros pasos de América en el espacio, calculados a mano.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 reveal">
+                    <div class="card mission-card h-100 p-4 text-white" data-bs-toggle="modal" data-bs-target="#infoModal" data-mission="apolo">
+                        <div class="card-body text-center">
+                            <div class="display-4 mb-3">🌕</div>
+                            <h4 class="card-title">Apolo 11</h4>
+                            <p class="card-text opacity-75">Sincronización lunar crítica. Sin margen de error.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 reveal">
+                    <div class="card mission-card h-100 p-4 text-white" data-bs-toggle="modal" data-bs-target="#infoModal" data-mission="supersonic">
+                        <div class="card-body text-center">
+                            <div class="display-4 mb-3">✈️</div>
+                            <h4 class="card-title">Supersónico</h4>
+                            <p class="card-text opacity-75">Investigación sobre el boom sónico y aerodinámica avanzada.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black text-secondary text-center py-5">
+        <div class="container">
+            <p class="mb-0">&copy; 2025 Homenaje Educativo. Diseño con Bootstrap 5.</p>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="infoModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content p-4">
+                <div class="modal-header border-0">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close">&times;</button>
+                </div>
+                <div class="modal-body text-center">
+                    <span id="modalIcon" class="display-1 d-block mb-3"></span>
+                    <h3 id="modalTitle" class="mb-4" style="color: #D4AF37;"></h3>
+                    <p id="modalDesc" class="lead"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        const canvas = document.getElementById('math-stars');
+        const ctx = canvas.getContext('2d');
+        let width, height, particles = [];
+        const symbols = ['+', '×', '∫', 'π', '∑', '√', 'dx', 'y', 'φ', '.', '{', '}'];
+
+        function resize() {
+            width = canvas.width = window.innerWidth;
+            height = canvas.height = window.innerHeight;
+        }
+
+        class Particle {
+            constructor() {
+                this.x = Math.random() * width;
+                this.y = Math.random() * height;
+                this.size = Math.random() * 12 + 5;
+                this.speedX = Math.random() * 0.4 - 0.2;
+                this.speedY = Math.random() * 0.4 - 0.2;
+                this.symbol = symbols[Math.floor(Math.random() * symbols.length)];
+                this.opacity = Math.random() * 0.4 + 0.1;
+            }
+            update() {
+                this.x += this.speedX;
+                this.y += this.speedY;
+                if (this.x > width) this.x = 0; else if (this.x < 0) this.x = width;
+                if (this.y > height) this.y = 0; else if (this.y < 0) this.y = height;
+            }
+            draw() {
+                ctx.fillStyle = `rgba(242, 240, 228, ${this.opacity})`;
+                ctx.font = `${this.size}px serif`;
+                ctx.fillText(this.symbol, this.x, this.y);
+            }
+        }
+
+        function initParticles() {
+            particles = [];
+            const count = window.innerWidth < 768 ? 25 : 50;
+            for(let i=0; i<count; i++) particles.push(new Particle());
+        }
+
+        function animateParticles() {
+            ctx.clearRect(0, 0, width, height);
+            ctx.strokeStyle = 'rgba(242, 240, 228, 0.04)';
+            ctx.lineWidth = 0.5;
+            for (let i = 0; i < particles.length; i++) {
+                particles[i].update();
+                particles[i].draw();
+                for (let j = i; j < particles.length; j++) {
+                    const dx = particles[i].x - particles[j].x;
+                    const dy = particles[i].y - particles[j].y;
+                    const dist = Math.sqrt(dx*dx + dy*dy);
+                    if (dist < 120) {
+                        ctx.beginPath();
+                        ctx.moveTo(particles[i].x, particles[i].y);
+                        ctx.lineTo(particles[j].x, particles[j].y);
+                        ctx.stroke();
+                    }
+                }
+            }
+            requestAnimationFrame(animateParticles);
+        }
+
+        window.addEventListener('resize', () => { resize(); initParticles(); });
+        resize(); initParticles(); animateParticles();
+
+        const navbar = document.getElementById('mainNavbar');
+        const reveals = document.querySelectorAll('.reveal');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+                navbar.classList.remove('navbar-dark'); 
+                navbar.classList.add('navbar-light');
+            } else {
+                navbar.classList.remove('scrolled');
+                navbar.classList.add('navbar-dark');
+                navbar.classList.remove('navbar-light');
+            }
+
+            const windowHeight = window.innerHeight;
+            const elementVisible = 100;
+            reveals.forEach((reveal) => {
+                const elementTop = reveal.getBoundingClientRect().top;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveal.classList.add('active');
+                }
+            });
+        });
+
+        window.dispatchEvent(new Event('scroll'));
+
+        const missionData = {
+            mercury: {
+                icon: "🚀",
+                title: "Proyecto Mercury & Freedom 7",
+                desc: "Katherine Johnson realizó el análisis de trayectoria para el vuelo de Alan Shepard, el primer estadounidense en el espacio. Más tarde, para la misión orbital de John Glenn, a pesar de que la NASA usaba computadoras electrónicas por primera vez, Glenn pidió específicamente a Johnson que verificara los cálculos a mano antes de despegar."
+            },
+            apolo: {
+                icon: "🌕",
+                title: "La Misión Apolo 11",
+                desc: "La precisión matemática era de vida o muerte. Johnson ayudó a sincronizar el Módulo Lunar con el Módulo de Comando en órbita. Dorothy Vaughan, por su parte, ya había preparado a la división de computación para usar máquinas IBM, asegurando que los datos complejos de reentrada fueran procesados a tiempo."
+            },
+            supersonic: {
+                icon: "✈️",
+                title: "Investigación Supersónica",
+                desc: "Mary Jackson trabajó en el Túnel de Presión Supersónico. Sus cálculos y experimentos sobre la capa límite y las fuerzas aerodinámicas ayudaron a entender cómo el aire se comporta a velocidades superiores a la del sonido, conocimientos cruciales para el diseño de aviones modernos y cohetes."
+            }
+        };
+
+        const infoModal = document.getElementById('infoModal');
+        
+        infoModal.addEventListener('show.bs.modal', function (event) {
+            const button = event.relatedTarget;
+            const missionType = button.getAttribute('data-mission');
+            const data = missionData[missionType];
+
+            if(data) {
+                const modalIcon = infoModal.querySelector('#modalIcon');
+                const modalTitle = infoModal.querySelector('#modalTitle');
+                const modalDesc = infoModal.querySelector('#modalDesc');
+
+                modalIcon.textContent = data.icon;
+                modalTitle.textContent = data.title;
+                modalDesc.textContent = data.desc;
+            }
+        });
+    </script>
+</body>
+</html>
